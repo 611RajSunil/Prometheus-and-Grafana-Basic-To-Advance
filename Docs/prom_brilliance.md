@@ -1,7 +1,7 @@
 
 # Unveiling the Architectural Brilliance of Prometheus
 
-![image](https://github.com/user-attachments/assets/4efe04d5-ca5a-49e2-b0b6-2f77456afa3e)
+![image](./Promethus_arch.png)
 
 
 Prometheus, the open-source monitoring and alerting toolkit, has become a cornerstone in the observability landscape. Its architecture is ingeniously designed to handle modern cloud-native environments with efficiency and reliability. Let's dive into the architectural components that make Prometheus so powerful.
