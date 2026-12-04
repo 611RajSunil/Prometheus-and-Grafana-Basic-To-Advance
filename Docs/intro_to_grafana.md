@@ -23,7 +23,7 @@ Grafana is an open-source analytics and visualization platform that transforms t
 - **Real-Time Monitoring:** Visualize live metrics with sub-second refresh rates.
 - **Collaboration:** Share dashboards across teams with granular permissions.
 
-![Grafana Architecture](https://grafana.com/static/img/docs/overview/grafana_architecture.png)  
+<!--![Grafana Architecture](https://grafana.com/static/img/docs/overview/grafana_architecture.png)  -->
 *(Source: [Official Grafana Docs](https://grafana.com/docs/grafana/latest/getting-started/))*
 
 ---
@@ -117,7 +117,7 @@ query_result(up{instance=~"$server:.*"})
 sum(rate(node_cpu_seconds_total[1m])) by (mode, cpu)
 ```
 
-![Grafana Heatmap](https://grafana.com/static/img/docs/heatmap/heatmap_example.png)
+<!--![Grafana Heatmap](https://grafana.com/static/img/docs/heatmap/heatmap_example.png)-->
 
 ---
 
