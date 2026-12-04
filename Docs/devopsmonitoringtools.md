@@ -74,7 +74,7 @@ Prometheus can monitor virtually any system with the right exporters:
 ---
 
 ## Architecture Overview
-![Prometheus Architecture](https://prometheus.io/assets/architecture.png)  
+<!--![Prometheus Architecture](https://prometheus.io/assets/architecture.png)  -->
 *(Source: [Official Prometheus Documentation](https://prometheus.io/docs/introduction/overview/))*
 
 1. **Targets:** Applications/services exposing metrics (via exporters or native instrumentation).
