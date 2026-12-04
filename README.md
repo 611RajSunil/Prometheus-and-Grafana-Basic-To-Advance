@@ -19,7 +19,7 @@ This repository contains comprehensive documentation and implementation guides f
   - Real-time metric collection
   - Custom dashboard creation
   - Performance trend analysis
-- [View Full Documentation](/docs/prometheus-grafana-monitoring.md)
+
 
 ### 2. Centralized Logging with ELK Stack
 - **Objective**: Automate log monitoring across environments
@@ -32,7 +32,7 @@ This repository contains comprehensive documentation and implementation guides f
   - Structured log processing
   - Custom Kibana dashboards
   - Docker container support
-- [View Full Documentation](/docs/elk-stack-logging.md)
+
 
 ## Grafana Resources
 
@@ -48,8 +48,6 @@ This repository contains comprehensive documentation and implementation guides f
 - **Tempo**: Distributed tracing backend
 - **Mimir**: Long-term metrics storage
 
-[Learn more about Grafana options](/docs/grafana-options.md)
-
 ## Getting Started
 
 ### Prerequisites
@@ -57,19 +55,9 @@ This repository contains comprehensive documentation and implementation guides f
 - Docker and Docker Compose (for ELK stack projects)
 - Java/Node.js runtime (depending on project)
 
-### Installation Guides
-1. [Setting up Prometheus & Grafana](/guides/prometheus-setup.md)
-2. [Deploying ELK Stack with Docker](/guides/elk-docker-deployment.md)
-3. [Configuring Grafana Enterprise](/guides/grafana-enterprise.md)
-
 ## Support & Resources
 - [Grafana Official Documentation](https://grafana.com/docs/)
 - [Elastic Stack Documentation](https://www.elastic.co/guide/index.html)
 - [Prometheus Documentation](https://prometheus.io/docs/)
-
-## Contributing
-Contributions are welcome! Please read our [contribution guidelines](CONTRIBUTING.md) before submitting pull requests.
-
-## License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+  
 ```
