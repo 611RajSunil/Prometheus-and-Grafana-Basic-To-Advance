@@ -134,7 +134,7 @@ echo "backup_exit_code $(echo $?)" | curl --data-binary @- http://pushgateway:90
 ---
 
 ## Architecture Deep Dive
-![Advanced Prometheus Architecture](https://miro.medium.com/v2/resize:fit:1400/1*6Q1zF8xY6Q8Z-0-0Q9Q9Qw.png)  
+<!--![Advanced Prometheus Architecture](https://miro.medium.com/v2/resize:fit:1400/1*6Q1zF8xY6Q8Z-0-0Q9Q9Qw.png)  -->
 *(Source: [CNCF Blog](https://www.cncf.io/blog/))*
 
 1. **Targets:** Instrumented apps, exporters, Pushgateway.
