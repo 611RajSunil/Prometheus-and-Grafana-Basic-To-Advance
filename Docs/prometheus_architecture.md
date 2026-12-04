@@ -23,6 +23,8 @@ Prometheus is an open-source **monitoring and alerting toolkit** designed for **
 
 ---
 
+![image](./Promethus_arch.png)
+
 ## **2. Prometheus Architecture (Deep Dive)**  
 ### **2.1 Core Components**  
 
