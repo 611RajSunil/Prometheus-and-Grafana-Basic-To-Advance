@@ -2,7 +2,7 @@
 ---
 # Monitoring & Logging Projects Repository
 
-![Grafana Dashboard Example](https://grafana.com/static/img/docs/v65/dashboard_example2.png)
+<!--![Grafana Dashboard Example](https://grafana.com/static/img/docs/v65/dashboard_example2.png)-->
 
 ## Overview
 This repository contains comprehensive documentation and implementation guides for modern monitoring and logging solutions using industry-standard tools like Prometheus, Grafana, and the ELK stack.
